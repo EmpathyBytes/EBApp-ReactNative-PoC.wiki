@@ -1,3 +1,4 @@
+## Welcome!
 Welcome to the EBApp-ReactNative-PoC wiki!
 
 The goal of this project is to create a cross platform empathy bytes app that dynamically grabs resources from the web. 
